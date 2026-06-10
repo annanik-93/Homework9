@@ -132,4 +132,5 @@ public class Main {
         System.out.println("Входной массив (прибыль по месяцам): " + Arrays.toString(inputArray5));
         System.out.println("Выходной массив (кол-во рентабельных месяцев): " + Arrays.toString(outputArray5));
     }
+
 }
